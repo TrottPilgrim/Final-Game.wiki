@@ -22,8 +22,8 @@ I need to draw more varieties of succulents as well, and better communicate visu
 
 ## VISUAL REFS
 
-[![random proplifting image from reddit](kre0itaose711.jpg)](https://www.reddit.com/r/proplifting/comments/8vdgmf/went_proplifting_at_lowes_today/)
+[![random proplifting image from reddit](https://github.com/TrottPilgrim/Final-Game/blob/master/imgs/kre0itaose711.jpg)](https://www.reddit.com/r/proplifting/comments/8vdgmf/went_proplifting_at_lowes_today/)
 ![a listing for some succulents on amazon](https://images-na.ssl-images-amazon.com/images/I/91D8MskeTSL._SX466_.jpg)
-![a picture of my friend Breadotop's succulent plant](IMG_4u8z6h.jpg)
+![a picture of my friend Breadotop's succulent plant](https://github.com/TrottPilgrim/Final-Game/blob/master/imgs/IMG_4u8z6h.jpg)
 [![I literally just saw this and I want it](https://pbs.twimg.com/media/D4ziOY6W0AAHTGr.jpg:large)](https://twitter.com/sailorhg/status/1120519157722824708?s=19)
     
